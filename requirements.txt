@@ -1,0 +1,18 @@
+# Core
+streamlit
+scikit-learn
+numpy
+pandas
+scipy
+joblib
+xgboost
+
+# Google Sheets
+gspread
+oauth2client
+
+# Rapport Word
+python-docx
+
+# Dates et formats
+python-dateutil
