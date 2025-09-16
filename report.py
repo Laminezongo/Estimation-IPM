@@ -12,7 +12,7 @@ from datetime import datetime
 REPORTS_DIR = "reports"
 os.makedirs(REPORTS_DIR, exist_ok=True)
 
-LOGO_PATH = "logo.png"  # logo placé dans le même dossier que app.py et report.py
+LOGO_PATH = "logo.PNG"  # logo placé dans le même dossier que app.py et report.py
 
 def generate_docx_report(
     id_enquete: str,
@@ -90,3 +90,4 @@ def generate_docx_report(
     doc.save(report_path)
 
     return report_path
+
